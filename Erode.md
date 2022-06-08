@@ -1,6 +1,6 @@
 ## 뜻 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_erode.svg" />  
 영어 단어 : erode.  
-동어 : .  
+동어 : [[Deteriorate]] = [[Erode]].  
 권장 한글 단어 : .  
 
 ## Data
