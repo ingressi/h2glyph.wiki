@@ -1,6 +1,6 @@
 ## 뜻 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_change.svg" />  
 영어 단어 : change.  
-동어 : .  
+동어 : [[Change]] = [[Modify]].  
 권장 한글 단어 : .  
 
 ## Data
