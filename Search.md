@@ -1,6 +1,6 @@
 ## 뜻 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_search.svg" />  
 영어 단어 : search.  
-동어 : .  
+동어 : [[Seek]] = [[Search]].  
 권장 한글 단어 : .  
 
 ## Data
