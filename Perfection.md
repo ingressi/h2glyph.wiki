@@ -1,1 +1,1 @@
-::synonym to -> [[Ballance]]
+::synonym to -> [[Balance]]
