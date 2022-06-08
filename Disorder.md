@@ -1,1 +1,1 @@
-::synonym to -> [[Disorder]]
+::synonym to -> [[Chaos]]
