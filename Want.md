@@ -1,4 +1,4 @@
-## 뜻 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_ㅈ뭇.svg" />  
+## 뜻 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_want.svg" />  
 영어 단어 : want.  
 동어 : .  
 권장 한글 단어 : .  
