@@ -310,7 +310,7 @@ TBU...
 [[Pursue2]]. 
 [[ResistanceB]]. 
 [[Response]]. 
-[[Signal3]]. 
+[[Signal2]]. 
 [[Sustain]]. 
 [[SustainAll]]. 
 TBU...
