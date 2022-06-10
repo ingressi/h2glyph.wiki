@@ -1,1 +1,1 @@
-::synonym to -> [[Portal]]
+::synonym to -> [[Portal]] -*Opening 어근은 다른 글리프([Open](https://github.com/ingressi/h2glyph/wiki/Open))와 겹쳐서 혼동을 야기함
