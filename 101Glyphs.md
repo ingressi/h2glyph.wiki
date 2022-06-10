@@ -206,6 +206,7 @@
 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_body.svg" /> [[Body]] = [[Shell]]  
 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_change.svg" /> [[Change]] = [[Modify]]  
 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_chaos.svg" /> [[Chaos]] = [[Disorder]]  
+<img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_chase.svg" /> [[Chase]] = [[Pursue2]]  
 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_civilization.svg" /> [[Civilization]] = [[Structure]] = [[Government]] = [[City]]  
 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_civilization.svg" /> [[City]] = [[Government]] = [[Structure]] = [[Civilization]]  
 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_end.svg" /> [[Close]] = [[Finality]] = [[End]]  
