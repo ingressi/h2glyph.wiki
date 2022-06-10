@@ -23,7 +23,6 @@
 [[Capture]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_capture.svg" /> / 
 [[Change]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_change.svg" /> / 
 [[Chaos]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_chaos.svg" /> / 
-[[Chase]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_chase.svg" /> / 
 [[Civilization]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_civilization.svg" /> / 
 [[City]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_city.svg" /> / 
 [[Clear]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_clear.svg" /> / 
@@ -207,7 +206,6 @@
 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_body.svg" /> [[Body]] = [[Shell]]  
 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_change.svg" /> [[Change]] = [[Modify]]  
 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_chaos.svg" /> [[Chaos]] = [[Disorder]]  
-<img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_chase.svg" /> [[Chase]] = [[Pursue2]]  
 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_civilization.svg" /> [[Civilization]] = [[Structure]] = [[Government]] = [[City]]  
 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_civilization.svg" /> [[City]] = [[Government]] = [[Structure]] = [[Civilization]]  
 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_end.svg" /> [[Close]] = [[Finality]] = [[End]]  
@@ -296,4 +294,20 @@
 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_you.svg" /> [[You]] = [[Other]]  
 
 ## List of deprecated glyphs
+TBU...
+[[1]]. 
+[[3]]. 
+[[Call]]. 
+[[Chase]]. 
+[[Creativity2]]. 
+[[EnlightenedB]]. 
+[[Heart]]. 
+[[L]]. 
+[[N]]. 
+[[Pursue2]]. 
+[[ResistanceB]]. 
+[[Response]]. 
+[[Signal3]]. 
+[[Sustain]]. 
+[[SustainAll]]. 
 TBU...
