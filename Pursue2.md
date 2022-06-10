@@ -1,1 +1,1 @@
-::synonym to -> [[Chase]]
+::synonym to -> [[Chase]] -*Pursue2 어근은 다른 글리프([Pursue](https://github.com/ingressi/h2glyph/wiki/Pursue))와 겹쳐서 혼동을 야기함
