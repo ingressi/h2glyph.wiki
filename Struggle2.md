@@ -1,1 +1,1 @@
-::synonym to -> [[Avoid]]* (*Struggle2 어근은 다른 글리프([[Struggle]])와 겹쳐서 혼동을 야기함)
+::synonym to -> [[Avoid]]* -*Struggle2 어근은 다른 글리프([[Struggle]])와 겹쳐서 혼동을 야기함
