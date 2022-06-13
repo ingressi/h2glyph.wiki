@@ -302,12 +302,12 @@ Legends : pink means deprecated. lightgray means synonym.
 [[Call]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_call.svg" />  
 [[Chase]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_chase.svg" />  
 [[Creativity2]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_creativity2.svg" />  
-[[EnlightenedB]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_enlightenedB.svg" />  
+[[EnlightenedB]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_enlightenedb.svg" />  
 [[Heart]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_heart.svg" />  
 [[L]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_l.svg" />  
 [[N]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_n.svg" />  
 [[Pursue2]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_pursue2.svg" />  
-[[ResistanceB]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_resistanceB.svg" />  
+[[ResistanceB]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_resistanceb.svg" />  
 [[Response]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_response.svg" />  
 [[Signal2]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_signal2.svg" />  
 [[Sustain]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_sustain.svg" />  
