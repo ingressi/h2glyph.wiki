@@ -188,6 +188,7 @@ Notice : if the word ends with number "2", it may contain confusion. (not recomm
 [[Them]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_them.svg" /> / 
 [[Thought]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_thought.svg" /> / 
 [[Together]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_together.svg" /> / 
+[[Toast]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_toast.svg" /> / 
 [[Truth]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_truth.svg" /> / 
 [[Unbounded]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_unbounded.svg" /> / 
 [[Us]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_us.svg" /> / 
