@@ -104,8 +104,8 @@ Notice : if the word ends with number "2", it may contain confusion. (not recomm
 [[Lifeforce]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_lifeforce.svg" /> / 
 [[Link]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_link.svg" /> / 
 [[LiveAgain]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_liveagain.svg" /> / 
-[[Lose]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_lose.svg" /> / 
-[[Loss]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_loss.svg" /> / 
+[[Lose]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_lose.svg" /> / 
+[[Loss]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_loss.svg" /> / 
 [[Me]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_me.svg" /> / 
 [[Message]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_message.svg" /> / 
 [[Message2]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_message2.svg" /> / 
