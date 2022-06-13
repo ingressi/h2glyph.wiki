@@ -284,7 +284,7 @@ Notice : if the word ends with number "2", it may contain some confusion. (not r
 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_repeat.svg" /> [[Repeat]] = [[Again]]  
 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_rescue.svg" /> [[Rescue]] = [[Save]]  
 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_resist.svg" /> [[Resist]] = [[Resistance]] = [[Struggle]]  
-<img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_resist.svg" /> [[Resistance]] = [[Resist]] = [[Struggle]]  
+<img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_resistance.svg" /> [[Resistance]] = [[Resist]] = [[Struggle]]  
 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_save.svg" /> [[Save]] = [[Rescue]]  
 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_search.svg" /> [[Search]] = [[Seek]]  
 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_seek.svg" /> [[Seek]] = [[Search]]  
