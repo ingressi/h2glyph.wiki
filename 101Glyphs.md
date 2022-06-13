@@ -111,6 +111,7 @@ Notice : if the word ends with number "2", it may contain some confusion. (not r
 [[Message]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_message.svg" /> / 
 [[Message2]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_message2.svg" /> / 
 [[Mind]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_mind.svg" /> / 
+[[Mind2]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_mind2.svg" /> / 
 [[Modify]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_modify.svg" /> / 
 [[More]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_more.svg" /> / 
 [[Mystery]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_mystery.svg" /> / 
