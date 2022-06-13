@@ -60,6 +60,7 @@ Notice : if the word ends with number "2", it may contain confusion. (not recomm
 [[Easy]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_easy.svg" /> / 
 [[End]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_end.svg" /> / 
 [[Enlightened]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_enlightened.svg" /> / 
+[[EnlightenedB]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_enlightenedb.svg" /> / 
 [[Equal]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_equal.svg" /> / 
 [[Erode]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_erode.svg" /> / 
 [[Escape]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_escape.svg" /> / 
@@ -78,6 +79,7 @@ Notice : if the word ends with number "2", it may contain confusion. (not recomm
 [[Harm]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_harm.svg" /> / 
 [[Harmony]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_harmony.svg" /> / 
 [[Have]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_have.svg" /> / 
+[[Heart]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_heart.svg" /> / 
 [[Help]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_help.svg" /> / 
 [[Hide]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_hide.svg" /> / 
 [[Human]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_human.svg" /> / 
@@ -152,6 +154,7 @@ Notice : if the word ends with number "2", it may contain confusion. (not recomm
 [[Rescue]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_rescue.svg" /> / 
 [[Resist]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_resist.svg" /> / 
 [[Resistance]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_resistance.svg" /> / 
+[[ResistanceB]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_resistanceb.svg" /> / 
 [[Response]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_response.svg" /> / 
 [[Restraint]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_restraint.svg" /> / 
 [[Retreat]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_retreat.svg" /> / 
@@ -197,6 +200,10 @@ Notice : if the word ends with number "2", it may contain confusion. (not recomm
 [[Worth]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_worth.svg" /> / 
 [[Xm]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_xm.svg" /> / 
 [[You]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_you.svg" /> / 
+[[1]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_1.svg" /> / 
+[[3]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_3.svg" /> / 
+[[l]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_l.svg" /> / 
+[[n]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_n.svg" /> / 
 
 ## List of synonym glyphs
 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_not.svg" /> [[Absent]] = [[No]] = [[Not]] = [[Inside]]  
