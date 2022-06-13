@@ -297,20 +297,18 @@ Legends : pink means deprecated. lightgray means synonym.
 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_you.svg" /> [[You]] = [[Other]]  
 
 ## List of deprecated glyphs
-TBU...
-[[1]]. 
-[[3]]. 
-[[Call]]. 
-[[Chase]]. 
-[[Creativity2]]. 
-[[EnlightenedB]]. 
-[[Heart]]. 
-[[L]]. 
-[[N]]. 
-[[Pursue2]]. 
-[[ResistanceB]]. 
-[[Response]]. 
-[[Signal2]]. 
-[[Sustain]]. 
-[[SustainAll]]. 
-TBU...
+[[1]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_1.svg" />  
+[[3]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_3.svg" />  
+[[Call]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_call.svg" />  
+[[Chase]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_chase.svg" />  
+[[Creativity2]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_creativity2.svg" />  
+[[EnlightenedB]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_enlightenedB.svg" />  
+[[Heart]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_heart.svg" />  
+[[L]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_l.svg" />  
+[[N]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_n.svg" />  
+[[Pursue2]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_pursue2.svg" />  
+[[ResistanceB]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_resistanceB.svg" />  
+[[Response]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_response.svg" />  
+[[Signal2]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_signal2.svg" />  
+[[Sustain]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_sustain.svg" />  
+[[SustainAll]] <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_sustainall.svg" />  
