@@ -1,6 +1,6 @@
 ## 뜻 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_pure.svg" />  
 영어 단어 : pure.  
-동어 : .  
+동어 : [[Pure]] = [[Purity]].  
 권장 한글 단어 : .  
 
 ## Data
