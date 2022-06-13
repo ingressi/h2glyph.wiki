@@ -1,6 +1,6 @@
 ## 뜻 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_not.svg" />  
 영어 단어 : not.  
-동어 : [[Absent]] = [[No]] = [[Not]] = [[Inside]]  
+동어 : [[Absent]] = [[No]] = [[Not]] z [[Inside]]  
 권장 한글 단어 : .  
 
 ## Data
