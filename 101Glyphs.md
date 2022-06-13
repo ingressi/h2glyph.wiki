@@ -109,7 +109,7 @@ Legends : pink means deprecated. lightgray means synonym.
 [[Modify]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_modify.svg" /> / 
 [[More]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_more.svg" /> / 
 [[Mystery]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_mystery.svg" /> / 
-[[N'zeer]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_n.svg" /> / 
+[[N'zeer]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_n'zeer.svg" /> / 
 [[Nzeer]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_nzeer.svg" /> / 
 [[Nature]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_nature.svg" /> / 
 [[Nemesis]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_nemesis.svg" /> / 
