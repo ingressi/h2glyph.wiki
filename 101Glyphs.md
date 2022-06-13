@@ -1,6 +1,7 @@
 # Glyph Dictionary
 ## List of glyphs
-Legends : pink means deprecated. lightgray means synonym.  
+Color legends : pink means deprecated. lightgray means synonym.  
+Notice : if the word ends with number "2", it may contain confusion. (not recommended)  
 [[Abandon]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_abandon.svg" /> / 
 [[Absent]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_absent.svg" /> / 
 [[Accept]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_accept.svg" /> / 
