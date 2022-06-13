@@ -24,6 +24,7 @@ Legends : pink means deprecated. lightgray means synonym.
 [[Capture]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_capture.svg" /> / 
 [[Change]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_change.svg" /> / 
 [[Chaos]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_chaos.svg" /> / 
+[[Chase]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_chase.svg" /> / 
 [[Civilization]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_civilization.svg" /> / 
 [[City]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_city.svg" /> / 
 [[Clear]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_clear.svg" /> / 
@@ -139,7 +140,7 @@ Legends : pink means deprecated. lightgray means synonym.
 [[Pure]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_pure.svg" /> / 
 [[Purity]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_purity.svg" /> / 
 [[Pursue]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_pursue.svg" /> / 
-[[Pursue2]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_pursue2.svg" /> / 
+[[Pursue2]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_pursue2.svg" /> / 
 [[Question]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_question.svg" /> / 
 [[React]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_react.svg" /> / 
 [[Rebel]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_rebel.svg" /> / 
