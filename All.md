@@ -6,7 +6,7 @@ Translate::
 * KO: 모두.  
 
 ## Data
-Length: 6. big.  
+Segment: 6. big.  
 Stroke: 6.  
 Code: ABCDEFA. AFEDCBA.  
 
