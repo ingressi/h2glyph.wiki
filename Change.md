@@ -1,12 +1,19 @@
-## 뜻 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_change.svg" />  
-영어 단어 : change.  
-동어 : [[Change]] = [[Modify]].  
-권장 한글 단어 : .  
+## Change glyph <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_change.svg" />  
+English: change.  
+Synonym: [[Change]] = [[Modify]].  
+Note: .  
+Translate::  
+* KO: 변함.  
 
 ## Data
-길이 : .  
-마디 : .  
-Code : .  
+Segment: 3.  
+Stroke: 3.  
+Code: IKDH. HDKI.  
 
-## 시퀀스
-change.  
+## Sequence
+USE MIND USE COURAGE CHANGE.  
+CHANGE PERSPECTIVE BEGIN NEW STRUGGLE.  
+... (TBU)  
+
+## Confusable
+.  
