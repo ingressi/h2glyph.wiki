@@ -6,7 +6,7 @@ Translate::
 * KO: 숨쉼.  
 
 ## Data
-Segment: 4.  
+Segment: 4. big.  
 Stroke: 2.  
 Code: FJKGB. BGKJF. FKB.  
 
