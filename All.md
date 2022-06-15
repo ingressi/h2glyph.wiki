@@ -1,7 +1,7 @@
 ## All glyph <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_all.svg" />  
 English: all.  
 Synonym: .  
-Note: 
+Note: .  
 Translate::  
 * KO: 모두.  
 
