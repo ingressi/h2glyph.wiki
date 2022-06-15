@@ -1,12 +1,19 @@
-## 뜻 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_capture.svg" />  
-영어 단어 : capture.  
-동어 : .  
-권장 한글 단어 : .  
+## Capture glyph <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_capture.svg" />  
+English: capture.  
+Synonym: .  
+Note: R-symmetry antonym to ([[Liberate]]).  
+Translate::  
+* KO: 잡다.  
 
 ## Data
-길이 : .  
-마디 : .  
-Code : .  
+Segment: 5.  
+Stroke: 4.  
+Code: BHKIED. DEIKHB. BHKED.  
 
-## 시퀀스
-capture.  
+## Sequence
+INTERRUPT ENLIGHTENED TECHNOLOGY CAPTURE VICTORY.  
+HELP ENLIGHTENMENT CAPTURE ALL PORTAL.  
+... (TBU)  
+
+## Confusable
+.  
