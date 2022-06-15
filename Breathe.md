@@ -1,12 +1,19 @@
-## 뜻 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_breathe.svg" />  
-영어 단어 : breathe.  
-동어 : .  
-권장 한글 단어 : .  
+## Breathe glyph <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_breathe.svg" />  
+English: breathe.  
+Synonym: [[Breathe]] = [[Live]].  
+Note: V-symmetry antonym to ([[Death]]).  
+Translate::  
+* KO: 숨쉼.  
 
 ## Data
-길이 : .  
-마디 : .  
-Code : .  
+Segment: 4.  
+Stroke: 2.  
+Code: FJKGB. BGKJF. FKB.  
 
-## 시퀀스
-breathe.  
+## Sequence
+BEGIN JOURNEY BREATHE XM EVOLUTION.  
+BREATHE INSIDE XM LOSE SELF.  
+... (TBU)  
+
+## Confusable
+.  
