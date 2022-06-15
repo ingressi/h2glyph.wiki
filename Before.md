@@ -1,12 +1,19 @@
-## 뜻 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_before.svg" />  
-영어 단어 : before.  
-동어 : .  
-권장 한글 단어 : .  
+## Before glyph <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_before.svg" />  
+English: before.  
+Synonym: .  
+Note: H-symmetry antonym to ([[After]]).  
+Translate::  
+* KO: 전에.  
 
 ## Data
-길이 : .  
-마디 : .  
-Code : .  
+Segment: 5.  
+Stroke: 3.  
+Code: BCHKGB. BGKHCB. BCKB. ... .  
 
-## 시퀀스
-before.  
+## Sequence
+MYSTERY BEFORE PURE KNOWLEDGE AFTER.  
+ESCAPE BEFORE DEATH END ALL.  
+... (TBU)  
+
+## Confusable
+.  
