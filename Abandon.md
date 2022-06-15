@@ -6,7 +6,7 @@ Translate::
 * KO: 포기.  
 
 ## Data
-Length: 6. big.  
+Segment: 6. big.  
 Stroke: 2.  
 Code: BGKIED. DEIKGB.  
 
