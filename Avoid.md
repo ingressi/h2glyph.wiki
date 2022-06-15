@@ -6,7 +6,7 @@ Translate::
 * KO: 배제.  
 
 ## Data
-Length: 4. big.  
+Segment: 4. big.  
 Stroke: 4.  
 Code: FAGBH. HBGAF.  
 
