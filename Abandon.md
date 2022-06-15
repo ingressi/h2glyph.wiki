@@ -1,7 +1,7 @@
 ## Abandon glyph <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_abandon.svg" />  
 English: abandon.  
 Synonym: .  
-Note: H-symmetry ([[Restraint]]).  
+Note: H-symmetry antonym to ([[Restraint]]).  
 Translate::  
 * KO: 포기.  
 
