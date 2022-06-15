@@ -1,12 +1,16 @@
-## 뜻 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_avoid.svg" />  
-영어 단어 : avoid.  
-동어 : Avoid = Struggle2*. -*Struggle2 어근은 다른 글리프([[Struggle]])와 겹쳐서 혼동을 야기함  
-권장 한글 단어 : .  
+## Avoid glyph <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_avoid.svg" />  
+English: avoid.  
+Synonym: [[Avoid]] = [[Struggle2]]*. -*Confusable with ([[Struggle]]).  
+Note: Better not read as struggle to prevent confusion.  
+Translate::  
+* KO: 배제.  
 
 ## Data
-길이 : .  
-마디 : .  
-Code : .  
+Length: 4. big.  
+Stroke: 4.  
+Code: FAGBH. HBGAF.  
 
-## 시퀀스
-avoid.  
+## Sequence
+AVOID CHAOS AVOID SHAPERS LIE.  
+NOURISH PORTAL AVOID WEAK FIELD.  
+... (TBU)  
