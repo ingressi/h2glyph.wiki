@@ -1,7 +1,7 @@
 ## Advance glyph <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_advance.svg" />  
 English: advance.  
 Synonym: .  
-Note: H-symmetry ([[Retreat]])
+Note: H-symmetry ([[Retreat]]).  
 Translate::  
 * KO: 후퇴.  
 
