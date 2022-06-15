@@ -6,7 +6,7 @@ Translate::
 * KO: 적응.  
 
 ## Data
-Length: 3.  
+Segment: 3.  
 Stroke: 3.  
 Code: FIKH. HKIF.  
 
