@@ -1,12 +1,15 @@
-## 뜻 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_barrier.svg" />  
-영어 단어 : barrier.  
-동어 : [[Barrier]] = [[Obstacle]].  
-권장 한글 단어 : .  
+## Barrier glyph <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_barrier.svg" />  
+English: barrier.  
+Synonym: [[Barrier]] = [[Obstacle]].  
+Note: H-symmetry antonym to ([[Path]]).  
+Translate::  
+* KO: 장벽.  
 
 ## Data
-길이 : .  
-마디 : .  
-Code : .  
+Length: 3. big1.  
+Stroke: 2.  
+Code: AKHC. CHKA. AKC.  
 
-## 시퀀스
-barrier.  
+## Sequence
+PORTAL BARRIER DEFEND HUMAN SHAPERS.  
+... (TBU)  
