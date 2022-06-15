@@ -1,7 +1,7 @@
 ## Adapt glyph <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_adapt.svg" />  
 English: adapt.  
 Synonym: .  
-Note: H-symmetry ([[Save]])
+Note: H-symmetry ([[Save]]).  
 Translate::  
 * KO: 적응.  
 
