@@ -1,12 +1,15 @@
-## 뜻 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_abandon.svg" />  
-영어 단어 : abandon.  
-동어 : .  
-권장 한글 단어 : 포기.  
+## Abandon glyph <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_abandon.svg" />  
+English: abandon.  
+Synonym: .  
+Translate::  
+* KO: 포기.  
 
 ## Data
-길이 : 6.  
-마디 : 2.  
-Code : BGKIED.  
+Length: 6.  
+Lines: 2.  
+Code: BGKIED. DEIKGB.  
 
-## 시퀀스
-Abandon.  
+## Sequence
+ABANDON FEAR DEFEND FUTURE  
+ABANDON FEAR SEE FUTURE  
+... (TBU)
