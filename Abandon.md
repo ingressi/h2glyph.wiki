@@ -6,11 +6,11 @@ Translate::
 * KO: 포기.  
 
 ## Data
-Length: 6.  
+Length: 6. big.  
 Stroke: 2.  
 Code: BGKIED. DEIKGB.  
 
 ## Sequence
-ABANDON FEAR DEFEND FUTURE  
-ABANDON FEAR SEE FUTURE  
+ABANDON FEAR DEFEND FUTURE.  
+ABANDON FEAR SEE FUTURE.  
 ... (TBU)
