@@ -45,6 +45,7 @@ Notice : if the word ends with number "2", it may contain some confusion. (not r
 [[Creativity2]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_creativity2.svg" /> / 
 [[Danger]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_danger.svg" /> / 
 [[Data]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_data.svg" /> / 
+[[Death]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_death.svg" /> / 
 [[Defend]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_defend.svg" /> / 
 [[Desire]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_desire.svg" /> / 
 [[Destination]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_destination.svg" /> / 
@@ -104,6 +105,7 @@ Notice : if the word ends with number "2", it may contain some confusion. (not r
 [[Lie]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_lie.svg" /> / 
 [[Lifeforce]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_lifeforce.svg" /> / 
 [[Link]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_link.svg" /> / 
+[[Live]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_live.svg" /> / 
 [[LiveAgain]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_liveagain.svg" /> / 
 [[Lose]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_lose.svg" /> / 
 [[Loss]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_loss.svg" /> / 
