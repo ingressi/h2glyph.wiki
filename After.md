@@ -6,7 +6,7 @@ Translate::
 * KO: 후에.  
 
 ## Data
-Length: 3.  
+Segment: 3.  
 Stroke: 3.  
 Code: BCKB. BKCB.  
 
