@@ -1,7 +1,7 @@
 ## Attack glyph <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_attack.svg" />  
 English: attack.  
 Synonym: [[Attack]] = [[War]].  
-Note: V-symmetry ([[Defend]]).  
+Note: V-symmetry antonym to ([[Defend]]).  
 Translate::  
 * KO: 전쟁.  
 
