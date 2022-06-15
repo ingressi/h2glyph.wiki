@@ -1,12 +1,19 @@
-## 뜻 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_chaos.svg" />  
-영어 단어 : chaos.  
-동어 : [[Chaos]] = [[Disorder]].  
-권장 한글 단어 : .  
+## Chaos glyph <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_chaos.svg" />  
+English: chaos.  
+Synonym: [[Chaos]] = [[Disorder]].  
+Note: .  
+Translate::  
+* KO: 혼돈.  
 
 ## Data
-길이 : .  
-마디 : .  
-Code : .  
+Segment: 7. big.  
+Stroke: 5.  
+Code: EFABGKID. DIKGBAFE. EFABID.  
 
-## 시퀀스
-chaos.  
+## Sequence
+CHAOS WAR CONFLICT DISCOVER PEACE.  
+AVOID CHAOS AVOID SHAPERS LIE.  
+... (TBU)  
+
+## Confusable
+.  
