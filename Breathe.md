@@ -1,7 +1,7 @@
 ## Breathe glyph <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_breathe.svg" />  
 English: breathe.  
 Synonym: [[Breathe]] = [[Live]].  
-Note: V-symmetry antonym to ([[Death]]).  
+Note: V-symmetry antonym to ([[Die]]).  
 Translate::  
 * KO: 숨쉼.  
 
