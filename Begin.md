@@ -1,12 +1,16 @@
-## 뜻 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_begin.svg" />  
-영어 단어 : begin.  
-동어 : .  
-권장 한글 단어 : .  
+## Begin glyph <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_begin.svg" />  
+English: begin.  
+Synonym: .  
+Note: Antonym glyph would be ([[End]]).  
+Translate::  
+* KO: 시작.  
 
 ## Data
-길이 : .  
-마디 : .  
-Code : .  
+Segment: 3. big1.  
+Stroke: 3.  
+Code: AIDH. HDIA.  
 
-## 시퀀스
-begin.  
+## Sequence
+BEGIN JOURNEY BREATHE XM EVOLUTION.  
+IMPERFECT MESSAGE BEGIN HUMAN CHAOS.  
+... (TBU)  
