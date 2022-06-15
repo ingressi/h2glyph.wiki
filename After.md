@@ -1,12 +1,15 @@
-## 뜻 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_after.svg" />  
-영어 단어 : after.  
-동어 : .  
-권장 한글 단어 : .  
+## After glyph <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_after.svg" />  
+English: after.  
+Synonym: .  
+Note: H-symmetry ([[Before]])
+Translate::  
+* KO: 후에.  
 
 ## Data
-길이 : .  
-마디 : .  
-Code : .  
+Length: 3.  
+Stroke: 3.  
+Code: BCKB. BKCB.  
 
-## 시퀀스
-after.  
+## Sequence
+MYSTERY BEFORE PURE KNOWLEDGE AFTER
+... (TBU)
