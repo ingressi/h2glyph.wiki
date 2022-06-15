@@ -1,12 +1,14 @@
-## 뜻 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_adapt.svg" />  
-영어 단어 : adapt.  
-동어 : .  
-권장 한글 단어 : .  
+## Adapt glyph <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_adapt.svg" />  
+English: adapt.  
+Synonym: .  
+Note: H-symmetry ([[Save]])
+Translate::  
+* KO: 적응.  
 
 ## Data
-길이 : .  
-마디 : .  
-Code : .  
+Length: 3.  
+Stroke: 3.  
+Code: FIKH. HKIF.  
 
-## 시퀀스
-adapt.  
+## Sequence
+... (TBU)
