@@ -1,12 +1,15 @@
-## 뜻 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_advance.svg" />  
-영어 단어 : advance.  
-동어 : .  
-권장 한글 단어 : .  
+## Advance glyph <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_advance.svg" />  
+English: advance.  
+Synonym: .  
+Note: H-symmetry ([[Retreat]])
+Translate::  
+* KO: 후퇴.  
 
 ## Data
-길이 : .  
-마디 : .  
-Code : .  
+Length: 2.  
+Stroke: 1.  
+Code: AJE. EJA. AE. EA.  
 
-## 시퀀스
-advance.  
+## Sequence
+ADVANCE CIVILIZATION PURSUE SHAPERS PATH
+... (TBU)
