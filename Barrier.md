@@ -6,7 +6,7 @@ Translate::
 * KO: 장벽.  
 
 ## Data
-Length: 3. big1.  
+Segment: 3. big1.  
 Stroke: 2.  
 Code: AKHC. CHKA. AKC.  
 
