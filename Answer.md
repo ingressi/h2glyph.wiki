@@ -1,12 +1,16 @@
-## 뜻 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_answer.svg" />  
-영어 단어 : answer.  
-동어 : .  
-권장 한글 단어 : .  
+## Answer glyph <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_answer.svg" />  
+English: answer.  
+Synonym: .  
+Note: .  
+Translate::  
+* KO: 대답.  
 
 ## Data
-길이 : .  
-마디 : .  
-Code : .  
+Length: 3.  
+Stroke: 3.  
+Code: JGLK. KLGJ.  
 
-## 시퀀스
-answer.  
+## Sequence
+ANSWER N'ZEER QUESTION POTENTIAL KNOWLEDGE.  
+ANSWER QUESTION DISCOVER DIFFICULT TRUTH.  
+... (TBU)
