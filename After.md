@@ -6,9 +6,9 @@ Translate::
 * KO: 후에.  
 
 ## Data
-Segment: 3.  
+Segment: 5. big1.  
 Stroke: 3.  
-Code: BCKB. BKCB.  
+Code: BCHKGB. BGKHCB. BKCB. ... .  
 
 ## Sequence
 MYSTERY BEFORE PURE KNOWLEDGE AFTER.  
