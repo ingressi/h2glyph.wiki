@@ -6,7 +6,7 @@ Translate::
 * KO: 후퇴.  
 
 ## Data
-Length: 2.  
+Segment: 2.  
 Stroke: 1.  
 Code: AJE. EJA. AE. EA.  
 
