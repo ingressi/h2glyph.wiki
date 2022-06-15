@@ -1,12 +1,15 @@
-## 뜻 <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_attack.svg" />  
-영어 단어 : attack.  
-동어 : [[Attack]] = [[War]].  
-권장 한글 단어 : .  
+## Attack glyph <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_attack.svg" />  
+English: attack.  
+Synonym: [[Attack]] = [[War]].  
+Note: V-symmetry ([[Defend]]). 
+Translate::  
+* KO: 전쟁.  
 
 ## Data
-길이 : .  
-마디 : .  
-Code : .  
+Length: 2. big.  
+Stroke: 2.  
+Code: EAC. CAE.  
 
-## 시퀀스
-attack.  
+## Sequence
+COURAGE ATTACK SHAPERS PORTAL TOGETHER.  
+... (TBU)  
