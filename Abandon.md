@@ -6,7 +6,7 @@ Translate::
 
 ## Data
 Length: 6.  
-Lines: 2.  
+Stroke: 2.  
 Code: BGKIED. DEIKGB.  
 
 ## Sequence
