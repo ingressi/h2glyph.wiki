@@ -6,7 +6,7 @@ Translate::
 * KO: 잡다.  
 
 ## Data
-Segment: 5.  
+Segment: 5. big.  
 Stroke: 4.  
 Code: BHKIED. DEIKHB. BHKED.  
 
