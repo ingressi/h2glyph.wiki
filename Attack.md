@@ -6,7 +6,7 @@ Translate::
 * KO: 전쟁.  
 
 ## Data
-Length: 2. big.  
+Segment: 2. big.  
 Stroke: 2.  
 Code: EAC. CAE.  
 
