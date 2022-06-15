@@ -6,7 +6,7 @@ Translate::
 * KO: 균형.  
 
 ## Data
-Length: 5. big.  
+Segment: 5. big.  
 Stroke: 5.  
 Code: AKHCDEIK. AKIEDCHK. AKCDEK. ... .  
 
