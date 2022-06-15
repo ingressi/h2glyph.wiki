@@ -6,7 +6,7 @@ Translate::
 * KO: 대답.  
 
 ## Data
-Length: 3.  
+Segment: 3.  
 Stroke: 3.  
 Code: JGLK. KLGJ.  
 
