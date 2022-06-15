@@ -8,7 +8,7 @@ Translate::
 ## Data
 Segment: 5.  
 Stroke: 3.  
-Code: BCHKGB. BGKHCB. BCKB. ... .  
+Code: FJKIEF. FEIKJF. FKEF. ... .  
 
 ## Sequence
 MYSTERY BEFORE PURE KNOWLEDGE AFTER.  
