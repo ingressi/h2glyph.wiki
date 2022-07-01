@@ -175,6 +175,7 @@ Notice : if the word ends with number "2", it may contain some confusion. (not r
 [[Shell]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_shell.svg" /> / 
 [[Shield]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_shield.svg" /> / 
 [[Signal]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_signal.svg" /> / 
+[[Signal2]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_signal2.svg" /> / 
 [[Simple]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_simple.svg" /> / 
 [[Soul]] : <img width="30" height="30" src="/ingressi/h2glyph/blob/main/g_soul.svg" /> / 
 [[Spirit]] : <img width="20" height="20" src="/ingressi/h2glyph/blob/main/g_spirit.svg" /> / 
